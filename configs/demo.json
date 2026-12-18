@@ -1,0 +1,12 @@
+{
+  "description": "Offline integration run using the map bundled by the authors",
+  "algorithms": ["astar_euc", "astar_oct", "theta", "lazy_theta", "field", "block", "sub2", "anya"],
+  "queries_per_map": 24,
+  "repeats": 3,
+  "warmup_passes": 1,
+  "timeout_seconds": 180,
+  "path_limit": 3,
+  "local_maps": [
+    {"name": "arena2", "type": "dao", "map": "third_party/anyangle/arena2.map", "scenarios": "third_party/anyangle/arena2.map.scen"}
+  ]
+}

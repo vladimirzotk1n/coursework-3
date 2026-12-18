@@ -1,0 +1,18 @@
+{
+  "description": "Exploratory comparison: 15 maps, bucket-stratified sample; not a full replication of SoCS 2015",
+  "algorithms": ["astar_euc", "astar_oct", "theta", "lazy_theta", "field", "block", "sub2", "anya"],
+  "queries_per_map": 32,
+  "repeats": 3,
+  "warmup_passes": 1,
+  "timeout_seconds": 300,
+  "path_limit": 3,
+  "datasets": [
+    {"dataset": "bg512", "maps": ["AR0011SR", "AR0012SR"]},
+    {"dataset": "dao", "maps": ["arena2", "brc000d"]},
+    {"dataset": "sc1", "maps": ["AcrosstheCape", "Aftershock"]},
+    {"dataset": "random", "maps": ["random512-10-0", "random512-20-0", "random512-30-0", "random512-40-0"]},
+    {"dataset": "maze", "maps": ["maze512-2-0", "maze512-8-0"]},
+    {"dataset": "street", "maps": ["Berlin_0_512", "Moscow_0_512"]},
+    {"dataset": "room", "maps": ["16room_000"]}
+  ]
+}
